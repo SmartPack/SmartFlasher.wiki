@@ -1,0 +1,6 @@
+* [Home](https://github.com/SmartPack/SmartFlasher/wiki#smart-flasher)
+* [Requirements](https://github.com/SmartPack/SmartFlasher/wiki#requirements)
+* [Downloads](https://github.com/SmartPack/SmartFlasher/wiki#downloads)
+* [Features](https://github.com/SmartPack/SmartFlasher/wiki#features)
+* [Donations](https://github.com/SmartPack/SmartFlasher/wiki#donations)
+* [Credits](https://github.com/SmartPack/SmartFlasher/wiki#credits)
